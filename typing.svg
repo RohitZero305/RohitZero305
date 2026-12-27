@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="72" viewBox="0 0 560 72" role="img" aria-labelledby="title" fill="#1769c0" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="bold">
+  <title id="title">Java, MySQL, AngularJS, JSP and Servlets</title>
+  <style>
+    @keyframes show{0%,24.9%{opacity:1}25%,100%{opacity:0}}
+    @keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    .line0{animation:show 19.2s -21.0s linear infinite both}
+    .type0{animation:type0 19.2s -21.0s steps(27,end) infinite both}
+    @keyframes type0{0%{transform:translateX(-405px)}9%,20%{transform:translateX(0)}24%,100%{transform:translateX(-405px)}}
+    .line1{animation:show 19.2s -16.2s linear infinite both}
+    .type1{animation:type1 19.2s -16.2s steps(25,end) infinite both}
+    @keyframes type1{0%{transform:translateX(-375px)}9%,20%{transform:translateX(0)}24%,100%{transform:translateX(-375px)}}
+    .line2{animation:show 19.2s -11.4s linear infinite both}
+    .type2{animation:type2 19.2s -11.4s steps(29,end) infinite both}
+    @keyframes type2{0%{transform:translateX(-435px)}9%,20%{transform:translateX(0)}24%,100%{transform:translateX(-435px)}}
+    .line3{animation:show 19.2s -6.6s linear infinite both}
+    .type3{animation:type3 19.2s -6.6s steps(29,end) infinite both}
+    @keyframes type3{0%{transform:translateX(-435px)}9%,20%{transform:translateX(0)}24%,100%{transform:translateX(-435px)}}
+    @media(prefers-color-scheme:dark){svg{fill:#79c0ff}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}.cursor{opacity:0}}
+  </style>
+  <defs>
+    <clipPath id="window0"><rect width="405" height="72" x="77.5" class="type0"/></clipPath>
+    <clipPath id="window1"><rect width="375" height="72" x="92.5" class="type1"/></clipPath>
+    <clipPath id="window2"><rect width="435" height="72" x="62.5" class="type2"/></clipPath>
+    <clipPath id="window3"><rect width="435" height="72" x="62.5" class="type3"/></clipPath>
+  </defs>
+  <g class="line0" opacity="1">
+    <text x="77.5" y="44" textLength="405" lengthAdjust="spacingAndGlyphs" clip-path="url(#window0)">Building web apps with Java</text>
+    <g class="type0"><rect class="cursor" x="484.5" y="23" width="2.5" height="26"/></g>
+  </g>
+  <g class="line1" opacity="0">
+    <text x="92.5" y="44" textLength="375" lengthAdjust="spacingAndGlyphs" clip-path="url(#window1)">Designing MySQL databases</text>
+    <g class="type1"><rect class="cursor" x="469.5" y="23" width="2.5" height="26"/></g>
+  </g>
+  <g class="line2" opacity="0">
+    <text x="62.5" y="44" textLength="435" lengthAdjust="spacingAndGlyphs" clip-path="url(#window2)">Creating AngularJS interfaces</text>
+    <g class="type2"><rect class="cursor" x="499.5" y="23" width="2.5" height="26"/></g>
+  </g>
+  <g class="line3" opacity="0">
+    <text x="62.5" y="44" textLength="435" lengthAdjust="spacingAndGlyphs" clip-path="url(#window3)">Working with JSP and Servlets</text>
+    <g class="type3"><rect class="cursor" x="499.5" y="23" width="2.5" height="26"/></g>
+  </g>
+</svg>

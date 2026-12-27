@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92">
+  <defs>
+    <linearGradient id="ocean">
+      <stop stop-color="#0d47a1"/>
+      <stop offset="1" stop-color="#217bdb"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .wave1{animation:flow 11s ease-in-out infinite alternate}
+    .wave2{animation:flow 15s ease-in-out infinite alternate-reverse}
+    @keyframes flow{from{transform:translateX(0)}to{transform:translateX(-196px)}}
+    @media(prefers-reduced-motion:reduce){.wave1,.wave2{animation:none}}
+  </style>
+  <path class="wave1" fill="#70c0fb" opacity=".58" d="M0 22Q196 48 454 18T909 16T1210 9V92H0Z"/>
+  <path class="wave2" fill="#2876c7" opacity=".56" d="M0 27Q215 0 483 30T911 21T1210 23V92H0Z"/>
+  <path class="wave1" fill="url(#ocean)" d="M0 36Q182 21 476 54T927 49T1210 43V92H0Z"/>
+</svg>

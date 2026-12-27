@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="30" viewBox="0 0 94 30" role="img">
+  <title>Gmail</title>
+  <rect x=".5" y=".5" width="93" height="29" rx="5" fill="#191631" stroke="#51486f"/>
+  <rect x="9" y="9" width="17" height="12" rx="1.4" fill="#fff5ed"/><path stroke="#ef7064" stroke-width="2.6" fill="none" d="M10 21V10l7.5 5.5L25 10v11"/>
+  <text x="57.5" y="19.8" text-anchor="middle" fill="#fff3df" font-family="Arial, sans-serif" font-size="13.4" font-weight="700">Gmail</text>
+</svg>
