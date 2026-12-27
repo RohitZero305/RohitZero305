@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Rohit Pansare | Java Full-Stack Developer">
+  <img src="./header.svg" width="100%" alt="Rohit Pansare | Java Full-Stack Developer">
   <br>
-  <img src="./assets/typing.svg" width="560" alt="Java web applications, AngularJS interfaces and MySQL databases">
+  <img src="./typing.svg" width="560" alt="Java web applications, AngularJS interfaces and MySQL databases">
 </div>
 
 ---
 
-## <img src="./assets/coffee.svg" width="26" alt=""> About Me
+## <img src="./coffee.svg" width="26" alt=""> About Me
 
 Hi, I'm **Rohit Pansare**, a **Java full-stack developer**. I build web applications with **JSP, Servlets, AngularJS and MySQL**.
 
@@ -14,12 +14,12 @@ I like following a feature from the database to the screen. For my banking proje
 
 During my **Java full-stack internship** (December 2025 – June 2026), I built AngularJS and Bootstrap interfaces for Java applications and reviewed code changes with my mentors on GitHub.
 
-## <img src="./assets/projects.svg" width="26" alt=""> Featured Projects
+## <img src="./projects.svg" width="26" alt=""> Featured Projects
 
 <table>
   <tr>
     <td width="26%" align="center">
-      <img src="./assets/insurance.webp" width="180" alt="Shield and insurance policy">
+      <img src="./insurance.webp" width="180" alt="Shield and insurance policy">
     </td>
     <td>
       <strong>Insurance Management System</strong><br>
@@ -29,7 +29,7 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
   </tr>
   <tr>
     <td width="26%" align="center">
-      <img src="./assets/bank.webp" width="180" alt="Bank building and gold coins">
+      <img src="./bank.webp" width="180" alt="Bank building and gold coins">
     </td>
     <td>
       <strong>Bank Management System</strong><br>
@@ -39,7 +39,7 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
   </tr>
   <tr>
     <td width="26%" align="center">
-      <a href="https://github.com/RohitZero305/Inventory-Management-System"><img src="./assets/inventory.webp" width="180" alt="View the Inventory Management System source code"></a>
+      <a href="https://github.com/RohitZero305/Inventory-Management-System"><img src="./inventory.webp" width="180" alt="View the Inventory Management System source code"></a>
     </td>
     <td>
       <strong>Inventory Management System</strong><br>
@@ -52,7 +52,7 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
 
 [Browse all my repositories →](https://github.com/RohitZero305?tab=repositories)
 
-## <img src="./assets/tools.svg" width="26" alt=""> Tech Stack
+## <img src="./tools.svg" width="26" alt=""> Tech Stack
 
 **Backend** &nbsp; `Core Java` `Advanced Java` `JSP` `Servlets`
 
@@ -64,18 +64,18 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
 
 **IDEs & editors** &nbsp; `Eclipse` `Spring Tool Suite` `IntelliJ IDEA` `VS Code`
 
-## <img src="./assets/education.svg" width="26" alt=""> Education
+## <img src="./education.svg" width="26" alt=""> Education
 
 - **Master of Computer Applications (MCA)** · VIIT, Baramati · 2024–2026 · CGPA 8.47
 - **BBA (Computer Applications)** · T. C. College, Baramati · 2021–2024 · CGPA 8.13
 
-## <img src="./assets/trophy.svg" width="26" alt=""> Certifications
+## <img src="./trophy.svg" width="26" alt=""> Certifications
 
 - **Full Stack Java Development** — Capgemini
 - **Cyber Security and Privacy** — NPTEL
 - **Web Development (CSS)** — Udemy
 
-## <img src="./assets/stats.svg" width="26" alt=""> GitHub Stats
+## <img src="./stats.svg" width="26" alt=""> GitHub Stats
 
 <p align="center">
   <a href="https://github.com/RohitZero305"><img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=RohitZero305&amp;show_icons=true&amp;hide_border=true&amp;bg_color=191631&amp;title_color=FFC28C&amp;text_color=E4DFF7&amp;icon_color=80E7D5&amp;ring_color=80E7D5&amp;border_radius=10" alt="Rohit Pansare's GitHub stats"></a>
@@ -85,12 +85,12 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
   <a href="https://github.com/RohitZero305"><img width="495" src="https://streak-stats.demolab.com/?user=RohitZero305&amp;hide_border=true&amp;background=191631&amp;ring=80E7D5&amp;fire=FF966D&amp;currStreakNum=FFCA94&amp;currStreakLabel=FFCA94&amp;sideNums=FFCA94&amp;sideLabels=E4DFF7&amp;dates=AEA8CC&amp;stroke=383156&amp;border_radius=10" alt="Rohit Pansare's GitHub contribution streak"></a>
 </p>
 
-## <img src="./assets/mail.svg" width="26" alt=""> Connect With Me
+## <img src="./mail.svg" width="26" alt=""> Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohit-pansare-85162724b/"><img src="./assets/linkedin.svg" width="94" alt="LinkedIn"></a>
-  <a href="https://github.com/RohitZero305"><img src="./assets/github.svg" width="94" alt="GitHub"></a>
-  <a href="mailto:rohitpansare3325@gmail.com"><img src="./assets/gmail.svg" width="94" alt="Email Rohit"></a>
+  <a href="https://www.linkedin.com/in/rohit-pansare-85162724b/"><img src="./linkedin.svg" width="94" alt="LinkedIn"></a>
+  <a href="https://github.com/RohitZero305"><img src="./github.svg" width="94" alt="GitHub"></a>
+  <a href="mailto:rohitpansare3325@gmail.com"><img src="./gmail.svg" width="94" alt="Email Rohit"></a>
 </p>
 
 <p align="center">
@@ -98,5 +98,5 @@ During my **Java full-stack internship** (December 2025 – June 2026), I built 
 </p>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="">
+  <img src="./footer.svg" width="100%" alt="">
 </div>
